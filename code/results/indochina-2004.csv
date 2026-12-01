@@ -1,0 +1,5 @@
+Graph,Threads,GeoTime(s),Speedup_All,Speedup_Move,Speedup_Agg,Speedup_Others,Modularity,Communities,Throughput(M_edges/s),Runtime_per_E,Move(%),Agg(%),Others(%),FirstPass(%)
+../data/indochina-2004/indochina-2004.mtx,1,7.8052,1.00,1.00,1.00,1.00,0.9638,4966,38.69,2.58e-08,52.9,13.7,33.4,69.6
+../data/indochina-2004/indochina-2004.mtx,2,6.0791,1.28,1.30,1.24,1.27,0.9637,4925,49.67,2.01e-08,52.3,14.0,33.6,69.8
+../data/indochina-2004/indochina-2004.mtx,4,3.9467,1.98,2.30,1.77,1.67,0.9637,4417,76.51,1.31e-08,45.5,15.2,39.3,63.4
+../data/indochina-2004/indochina-2004.mtx,8,6.8109,1.15,1.40,1.26,0.88,0.9637,4457,44.34,2.26e-08,43.9,12.3,43.8,58.3

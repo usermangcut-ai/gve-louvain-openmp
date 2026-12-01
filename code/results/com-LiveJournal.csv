@@ -1,0 +1,5 @@
+Graph,Threads,GeoTime(s),Speedup_All,Speedup_Move,Speedup_Agg,Speedup_Others,Modularity,Communities,Throughput(M_edges/s),Runtime_per_E,Move(%),Agg(%),Others(%),FirstPass(%)
+../data/com-LiveJournal/com-LiveJournal.mtx,1,5.3308,1.00,1.00,1.00,1.00,0.7101,8046,13.01,7.69e-08,75.4,13.9,10.7,89.8
+../data/com-LiveJournal/com-LiveJournal.mtx,2,3.0970,1.72,1.88,1.42,1.28,0.7067,8272,22.40,4.46e-08,69.0,16.5,14.5,86.0
+../data/com-LiveJournal/com-LiveJournal.mtx,4,2.4457,2.18,2.65,1.43,1.36,0.7112,6187,28.36,3.53e-08,62.0,20.7,17.2,83.3
+../data/com-LiveJournal/com-LiveJournal.mtx,8,2.0903,2.55,3.45,1.41,1.41,0.7124,7798,33.18,3.01e-08,55.8,24.7,19.5,79.7

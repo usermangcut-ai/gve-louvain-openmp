@@ -1,0 +1,4 @@
+# Nap xong: N=7414866, M=301969638 muc ke, 55.1601 s, max threads=8
+Graph,Threads,GeoTime(s),Speedup_All,Speedup_Move,Speedup_Agg,Speedup_Others,Modularity,Communities,Throughput(M_edges/s),Runtime_per_E,Move(%),Agg(%),Others(%),FirstPass(%)
+../data/indochina-2004/indochina-2004.mtx,4,4.7022,0.00,0.00,0.00,0.00,0.9637,4386,64.22,1.56e-08,42.2,12.5,45.3,57.4
+../data/indochina-2004/indochina-2004.mtx,8,4.9880,0.00,0.00,0.00,0.00,0.9636,4377,60.54,1.65e-08,40.0,14.7,45.4,57.6
